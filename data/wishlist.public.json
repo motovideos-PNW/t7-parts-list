@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T09:50:00-08:00",
+ "updatedAt": "2026-11-28T09:30:00-08:00",
  "settings": {
   "region": "WA"
  },
@@ -1424,8 +1424,8 @@
    "url": "https://www.nicecnc.com/products/shorty-brake-clutch-lever-for-yamaha-tenere700-xtz700-2019-2024-xsr700-2018-2024-mt-07-2018-2020",
    "price": 51.99,
    "priceFrom": false,
-   "inStock": false,
-   "stockText": "Listing no longer found on NiceCNC (checked 2026-11-27)",
+   "inStock": true,
+   "stockText": "Back in stock on NiceCNC (checked 2026-11-28)",
    "promo": "Sale: $51.99 (was $69.99)",
    "fitment": "Title: Tenere 700 / XTZ700 2019-2025 (URL says 2024 — confirm)"
   },
@@ -1440,8 +1440,8 @@
    "url": "https://www.nicecnc.com/products/lengthened-enlarged-footpeg-for-yamaha-tenere700",
    "price": 69.99,
    "priceFrom": true,
-   "inStock": false,
-   "stockText": "Listing no longer found on NiceCNC (checked 2026-11-27)",
+   "inStock": true,
+   "stockText": "Back in stock on NiceCNC (checked 2026-11-28)",
    "promo": "Sale: from $69.99 (was $99.99)",
    "fitment": "Title: T7 XTZ700 19-25"
   },
@@ -4093,9 +4093,9 @@
    "specs": "1L · compact",
    "type": "aftermarket",
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "In stock at Gearfool (checked 2026-11-21); sold out at Cascade Designs",
-   "promo": "Sale at Gearfool: $41.21 (was $54.95, 25% off)",
+   "inStock": false,
+   "stockText": "Sold out at Gearfool and Cascade Designs (checked 2026-11-28)",
+   "promo": "Gearfool price $41.21 while listed; currently sold out",
    "fitment": "Universal camping gear — no bike fitment needed",
    "alsoAt": [
     {
@@ -4236,9 +4236,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4255,9 +4255,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4327,9 +4327,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4345,9 +4345,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
