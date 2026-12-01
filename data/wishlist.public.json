@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:30:00-08:00",
+ "updatedAt": "2026-12-01T09:30:00-08:00",
  "settings": {
   "region": "WA"
  },
@@ -1487,11 +1487,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0330/2513/0555/products/msr-or-msr-fuel-bottles-moto-camp-nerd-motorcycle-camping-1.jpg?v=1729095325",
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/msr-msr®-fuel-bottles",
-   "price": 17.96,
+   "price": 23.95,
    "priceFrom": true,
    "inStock": true,
-   "stockText": "In Stock (checked 2026-11-21)",
-   "promo": "Sale: 11 oz $17.96 (was $23.95); 20 oz $22.46, 30 oz $26.21",
+   "stockText": "In Stock (checked 2026-12-01)",
+   "promo": "Sale ended; regular pricing from $23.95 (11 oz)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1551,11 +1551,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0330/2513/0555/files/RiggGearHurricaneSaddlebags_13.jpg?v=1729099130",
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/nelson-rigg-hurricane-dry-saddlebags",
-   "price": 234.47,
+   "price": 334.95,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
-   "promo": "Sale: $234.47 (was $334.95) - 30% off at MotoCampNerd (checked 2026-11-27)",
+   "promo": "Sale ended (was $234.47 / 30% off); now $334.95 (checked 2026-12-01)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1567,11 +1567,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0330/2513/0555/files/Rigg-GearHurricaneAdventureTailBag_1_3.jpg?v=1748904405",
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/nelson-rigg-hurricane-adventure-tail-bag-28l",
-   "price": 129.47,
+   "price": 184.95,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
-   "promo": "Sale: $129.47 (was $184.95) - 30% off at MotoCampNerd (checked 2026-11-27)",
+   "promo": "Sale ended (was $129.47 / 30% off); now $184.95 (checked 2026-12-01)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1649,8 +1649,8 @@
    "url": "https://motocampnerd.com/products/corus-quilt-rapide-pad-light-comfort-20-f",
    "price": 529.9,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "In Stock",
+   "inStock": false,
+   "stockText": "Out of stock at MotoCampNerd (checked 2026-12-01)",
    "promo": "October: free MCN Crush Cap on orders over $250",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
@@ -2004,11 +2004,11 @@
    "image": "https://www.rei.com/media/d61113b9-0a6e-4e0b-b2cd-d6cf0ca8e3a5.jpg",
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/collections/sleeping-pad/products/big-agnes-rapide-sl-insulated-1",
-   "price": 127.46,
+   "price": 119.96,
    "priceFrom": true,
    "inStock": true,
-   "stockText": "In stock at MotoCampNerd (checked 2026-11-25)",
-   "promo": "MotoCampNerd sale: Regular $127.46 (was $169.95), Petite $119.96; REI from $159.95.",
+   "stockText": "In stock at MotoCampNerd (checked 2026-12-01)",
+   "promo": "MotoCampNerd from $119.96 (Petite); sale on Regular appears ended (REI from $159.95).",
    "fitment": "Universal camping gear — no bike fitment needed",
    "specs": "4.25 in · R4.8 · packed 4 x 7 in (Regular) · 4.4★ (307)",
    "alsoAt": [
@@ -2097,11 +2097,11 @@
    "image": null,
    "site": "Helinox",
    "url": "https://www.helinox.com/products/chair-zero",
-   "price": 97.97,
+   "price": 139.95,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock (Helinox list endpoint)",
-   "promo": "Sale: $97.97 (was $139.95) - 30% off at Helinox (checked 2026-11-27)",
+   "stockText": "In stock (Helinox list endpoint, 2026-12-01)",
+   "promo": "30% off sale ended (was $97.97); now $139.95",
    "fitment": "Universal camping gear — no bike fitment needed",
    "specs": "~1 lb 2.5 oz · packed 14 x 4 x 4 in"
   },
@@ -2283,13 +2283,13 @@
    "image": "https://cdn.shopify.com/s/files/1/0864/4657/1850/files/Armadillo-Stacked.png?v=1765367372",
    "site": "Giant Loop",
    "url": "https://giantloopmoto.com/products/armadillo-bag-gray",
-   "price": 100,
+   "price": 125,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock (Gray 3 gal) - $100.00 as of 2026-11-22 (was $125, sale)",
+   "stockText": "In Stock (Gray 3 gal) - $125.00 as of 2026-12-01",
    "specs": "3 gal (11.4 L) · 24.5 x 13.25 x 5 in filled · black or gray",
    "fitment": "Giant Loop: Universal / strap-on — no bike-specific fitment needed",
-   "promo": "Sale: $100 (was $125) at Giant Loop"
+   "promo": "Sale ended (was $100); regular $125 at Giant Loop"
   },
   {
    "id": "fb-rotopax-1",
@@ -4236,9 +4236,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4255,9 +4255,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4327,9 +4327,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4345,9 +4345,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
