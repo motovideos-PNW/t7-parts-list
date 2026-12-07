@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:17:28-08:00",
+ "updatedAt": "2026-12-07T09:17:13-08:00",
  "settings": {
   "region": "WA"
  },
@@ -3322,8 +3322,8 @@
    "url": "https://us.camel-adv.com/products/yamaha-700-tenere-700-frame-brace",
    "price": 99,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "In stock at Camel ADV (checked 2026-11-25); was out of stock",
+   "inStock": false,
+   "stockText": "Out of stock at Camel ADV as of 2026-12-07",
    "fitment": "Camel ADV: all years of standard T7; does NOT fit World Raid",
    "promo": null
   },
@@ -4236,9 +4236,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4255,9 +4255,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4327,9 +4327,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4345,9 +4345,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
