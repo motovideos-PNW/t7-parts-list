@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:17:13-08:00",
+ "updatedAt": "2026-12-08T09:17:15-08:00",
  "settings": {
   "region": "WA"
  },
@@ -1695,11 +1695,10 @@
    "image": null,
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/helinox-chair-one",
-   "price": 76.97,
+   "price": 109.95,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock (checked 2026-11-21)",
-   "promo": "Sale: $76.97 (was $109.95, ~30% off)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -2447,13 +2446,12 @@
    "image": "https://cdn.shopify.com/s/files/1/0825/3331/8951/files/Street_Bike_Tire_Changer_1.jpg?v=1789080958",
    "site": "Rabaconda",
    "url": "https://us.rabaconda.com/products/street-bike-tire-changer",
-   "price": 639,
+   "price": 739,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
    "specs": "Base unit · hubs 15–32 mm · add adapters out to 68 mm",
-   "fitment": "Rabaconda: works on spoked wheels 12–21 in, tires to 250 mm — confirm adapters for your hubs",
-   "promo": "Sale: $639 (was $739)"
+   "fitment": "Rabaconda: works on spoked wheels 12–21 in, tires to 250 mm — confirm adapters for your hubs"
   },
   {
    "id": "rc-starter",
@@ -2464,13 +2462,13 @@
    "image": "https://cdn.shopify.com/s/files/1/0825/3331/8951/files/SBTC-Starter-7-2025-No-text_copy.jpg?v=1779890292",
    "site": "Rabaconda",
    "url": "https://us.rabaconda.com/products/starter-kit-street-bike-tire-changer",
-   "price": 673,
+   "price": 759,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
    "specs": "Changer + grease + brush (was $773)",
    "fitment": "Rabaconda: works on spoked wheels 12–21 in, tires to 250 mm — confirm adapters for your hubs",
-   "promo": "Bundle/sale price $673 (was $773)"
+   "promo": "Sale: $759 (was $773)"
   },
   {
    "id": "rc-strap",
@@ -2566,13 +2564,12 @@
    "image": "https://cdn.shopify.com/s/files/1/0825/3331/8951/files/MotorcycleWheelBalancer.jpg?v=1763695196",
    "site": "Rabaconda",
    "url": "https://us.rabaconda.com/products/motorcycle-wheel-balancer",
-   "price": 169,
+   "price": 199,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
    "specs": "Accessory for Street Bike Tire Changer",
-   "fitment": "Rabaconda: works on spoked wheels 12–21 in, tires to 250 mm — confirm adapters for your hubs",
-   "promo": "Sale: $169 (was $199)"
+   "fitment": "Rabaconda: works on spoked wheels 12–21 in, tires to 250 mm — confirm adapters for your hubs"
   },
   {
    "id": "w-woody-set-blk",
@@ -4069,13 +4066,13 @@
    "image": "https://cdn.shopify.com/s/files/1/0663/1977/8014/files/PlatypusGravityWorksSysytemStaffPick.jpg?v=1742923785",
    "site": "Gearfool",
    "url": "https://www.gearfool.com/products/platypus-gravityworks-water-filter-system-4-l",
-   "price": 101.21,
+   "price": 134.95,
    "specs": "4.0L · 1.75 L/min · hollow-fiber filter",
    "type": "aftermarket",
    "priceFrom": false,
    "inStock": false,
    "stockText": "4.0L sold out at Gearfool and Cascade Designs as of 2026-11-21 (Gearfool sale price $101.21, was $134.95)",
-   "promo": "Sale at Gearfool: $101.21 (was $134.95) - sold out",
+   "promo": "Gearfool sale ended ($134.95 list); sold out",
    "fitment": "Universal camping gear — no bike fitment needed",
    "alsoAt": [],
    "foundAt": "2026-10-18",
@@ -4089,13 +4086,13 @@
    "image": "https://cdn.shopify.com/s/files/1/0574/0642/3174/files/13903-platypus-quickdraw-1L_system-connected.jpg?v=1724820266",
    "site": "Gearfool",
    "url": "https://www.gearfool.com/products/platypus-quickdraw-1l",
-   "price": 41.21,
+   "price": 54.95,
    "specs": "1L · compact",
    "type": "aftermarket",
    "priceFrom": false,
    "inStock": false,
    "stockText": "Sold out at Gearfool and Cascade Designs (checked 2026-11-28)",
-   "promo": "Gearfool price $41.21 while listed; currently sold out",
+   "promo": "Gearfool price now $54.95; sold out",
    "fitment": "Universal camping gear — no bike fitment needed",
    "alsoAt": [
     {
@@ -4236,9 +4233,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4255,9 +4252,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4327,9 +4324,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4345,9 +4342,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
