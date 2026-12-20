@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:17:15-08:00",
+ "updatedAt": "2026-12-20T09:17:55-08:00",
  "settings": {
   "region": "WA"
  },
@@ -928,8 +928,8 @@
    "url": "https://www.rockymountainatvmc.com/parts/tusk-adv-tool-kit-p?v=21674",
    "price": 149.99,
    "priceFrom": true,
-   "inStock": false,
-   "stockText": "Out of stock at RMATVMC (checked 2026-12-03)",
+   "inStock": true,
+   "stockText": "Back in stock at RMATVMC - 1 left (checked 2026-12-20)",
    "promo": "Quick Cash rewards; low-price guarantee",
    "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
   },
@@ -1102,11 +1102,11 @@
    "image": "https://images.rockymountainatvmc.com/images/prod/275/s/swm_25_adv_han_gua_kit-2165840001.jpg",
    "site": "RMATVMC",
    "url": "https://www.rockymountainatvmc.com/parts/sw-motech-adventure-handguard-kit-p?v=21674",
-   "price": 144.5,
+   "price": 170,
    "priceFrom": true,
    "inStock": true,
-   "stockText": "In stock — choose option/size at checkout",
-   "promo": "Sale price at RMATVMC (was $170.00, ~15% off) as of 2026-11-24.",
+   "stockText": "In stock (5) at RMATVMC - choose option at checkout",
+   "promo": "Sale ended: back to regular $170.00 (was $144.50 on sale), checked 2026-12-20",
    "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
   },
   {
@@ -1681,8 +1681,8 @@
    "url": "https://motocampnerd.com/products/jetboil-mightymo",
    "price": 64.99,
    "priceFrom": false,
-   "inStock": false,
-   "stockText": "Out of stock at MotoCampNerd (checked 2026-12-03)",
+   "inStock": true,
+   "stockText": "In Stock",
    "promo": "Sale ended (was $48.74 on 2026-11-27); now $64.99 and out of stock.",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
@@ -2218,7 +2218,7 @@
    "price": 112.46,
    "priceFrom": false,
    "inStock": false,
-   "stockText": "Sold out at MotoCampNerd (rechecked Oct 27); ZOLEO Global at $199.99 in stock",
+   "stockText": "Sold out at MotoCampNerd (checked 2026-12-20); newer ZOLEO Global now $149.99 (was $199.99) and in stock there",
    "promo": "On sale (was $149.95)",
    "fitment": "Universal / gear — no bike fitment needed",
    "specs": "Was $149.95"
@@ -2333,7 +2333,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0396/9401/products/msr-fuel-storage-fuel-storage-bottle-1l-28290731606077.jpg?v=1628215442",
    "site": "Mosko Moto",
    "url": "https://moskomoto.com/products/msr-1l-fuel-bottle",
-   "price": 27.95,
+   "price": 34.95,
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
@@ -2992,8 +2992,8 @@
    "url": "https://www.rockymountainatvmc.com/parts/k-tech-fork-seals-p?v=21674",
    "price": 29.83,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "Listed in stock",
+   "inStock": false,
+   "stockText": "Temporarily out of stock at RMATVMC (checked 2026-12-20)",
    "fitment": "RMATVMC vehicle filter: 2025 Yamaha Tenere 700",
    "promo": null
   },
@@ -3285,12 +3285,12 @@
    "image": "https://images.rockymountainatvmc.com/images/prod/160/t/tus_21_bra_ble_vac_pum_kit.jpg",
    "site": "RMATVMC",
    "url": "https://www.rockymountainatvmc.com/parts/tusk-brake-bleeder-vacuum-pump-kit-p?v=21674",
-   "price": 19.99,
+   "price": 25.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "Listed in stock; price drop from $25.99 (2026-11-17)",
+   "stockText": "In stock (5+) at RMATVMC",
    "fitment": "Universal tool",
-   "promo": null
+   "promo": "Sale ended: back to $25.99 (was $19.99 on sale), checked 2026-12-20"
   },
   {
    "id": "bf-cleaner",
@@ -3319,8 +3319,8 @@
    "url": "https://us.camel-adv.com/products/yamaha-700-tenere-700-frame-brace",
    "price": 99,
    "priceFrom": false,
-   "inStock": false,
-   "stockText": "Out of stock at Camel ADV as of 2026-12-07",
+   "inStock": true,
+   "stockText": "In Stock",
    "fitment": "Camel ADV: all years of standard T7; does NOT fit World Raid",
    "promo": null
   },
@@ -4233,9 +4233,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4252,9 +4252,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4324,9 +4324,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4342,9 +4342,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
@@ -4492,11 +4492,11 @@
    "image": "https://images.rockymountainatvmc.com/images/prod/275/m/msr_23_jac_voy_adv-gry-1.jpg",
    "site": "RMATVMC",
    "url": "https://www.rockymountainatvmc.com/riding-gear/msr-voyager-adventure-jacket-p",
-   "price": 209.99,
+   "price": 249.99,
    "priceFrom": false,
    "inStock": true,
    "stockText": "Sizes listed; per-size stock not confirmed on RMATVMC (checked Oct 23)",
-   "promo": "Price drop at RMATVMC: now $209.99 (was $249.99), checked 2026-12-03",
+   "promo": "Sale ended: back to $249.99 (was $209.99 on sale), checked 2026-12-20",
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.70★ (57) · Black/Grey · CE L1 armor · more pockets than you asked for, incl. a rear 2L hydration pocket",
    "foundAt": "2026-10-23",
@@ -4549,11 +4549,11 @@
    "image": "https://images.rockymountainatvmc.com/images/prod/275/m/msr_23_pan_voy_adv-gry-2074250014-1.jpg",
    "site": "RMATVMC",
    "url": "https://www.rockymountainatvmc.com/riding-gear/msr-voyager-adventure-pant-p",
-   "price": 169.99,
+   "price": 199.99,
    "priceFrom": false,
    "inStock": true,
    "stockText": "Sizes listed; per-size stock not confirmed on RMATVMC (checked Oct 23)",
-   "promo": "Price drop at RMATVMC: now $169.99 (was $199.99), checked 2026-12-03",
+   "promo": "Sale ended: back to $199.99 (was $169.99 on sale), checked 2026-12-20",
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.49★ (50) · Black/Grey · waist 30-44 incl. Tall · 2 waist + 1 thigh pocket",
    "foundAt": "2026-10-23",
