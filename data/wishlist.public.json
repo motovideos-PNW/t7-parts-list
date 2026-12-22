@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T09:17:55-08:00",
+ "updatedAt": "2026-12-21T09:26:14-08:00",
  "settings": {
   "region": "WA"
  },
@@ -452,6 +452,16 @@
    "returns": "See site (US store touratech-usa.com: 60-day returns)",
    "note": "EU store, prices in EUR; US shipping not confirmed. US store touratech-usa.com sits behind a bot check, so it was not read.",
    "estimated": true
+  },
+  "Flextail": {
+   "url": "https://flextail.com",
+   "shipping": {
+    "freeOver": 9999,
+    "flat": 0
+   },
+   "returns": "Check site",
+   "note": "Shipping cost not verified",
+   "estimated": true
   }
  },
  "items": [
@@ -464,10 +474,10 @@
    "image": "https://www.cyclegear.com/_a/product_images/2063/3630/michelin_anakee_wild_tires_750x750.jpg",
    "site": "CycleGear",
    "url": "https://www.cyclegear.com/tires/michelin-anakee-wild-tires?vehicle_id=38595&sku_id=1206730",
-   "price": 166.99,
+   "price": 158.64,
    "inStock": true,
    "stockText": "In Stock — ships within 24 hrs",
-   "promo": "25% off MSRP; free shipping over $49.99.",
+   "promo": "29% off MSRP ($222.95); free shipping over $49.99.",
    "fitment": "CycleGear vehicle filter: 2025 Yamaha Tenere 700"
   },
   {
@@ -479,10 +489,10 @@
    "image": "https://www.cyclegear.com/_a/product_images/2063/3630/michelin_anakee_wild_tires_750x750.jpg",
    "site": "CycleGear",
    "url": "https://www.cyclegear.com/tires/michelin-anakee-wild-tires?vehicle_id=38595&sku_id=1284123",
-   "price": 266.99,
+   "price": 253.22,
    "inStock": true,
    "stockText": "In Stock — ships within 24 hrs",
-   "promo": "28% off MSRP; free shipping over $49.99.",
+   "promo": "32% off MSRP ($369.99); free shipping over $49.99.",
    "fitment": "CycleGear vehicle filter: 2025 Yamaha Tenere 700"
   },
   {
@@ -714,8 +724,8 @@
    "url": "https://www.rockymountainatvmc.com/parts/r%26g-racing-radiator-guard-p?v=21674",
    "price": 94.99,
    "inStock": false,
-   "stockText": "No 2025 T7 fitment shown / no price on RMATVMC page as of 2026-11-17 - check Camel ADV guard instead",
-   "promo": "Quick Cash rewards; low-price guarantee",
+   "stockText": "Discontinued at RMATVMC (2026-12-21) - see Camel ADV guard instead",
+   "promo": null,
    "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
   },
   {
@@ -928,8 +938,8 @@
    "url": "https://www.rockymountainatvmc.com/parts/tusk-adv-tool-kit-p?v=21674",
    "price": 149.99,
    "priceFrom": true,
-   "inStock": true,
-   "stockText": "Back in stock at RMATVMC - 1 left (checked 2026-12-20)",
+   "inStock": false,
+   "stockText": "Temporarily out of stock at RMATVMC (checked 2026-12-21)",
    "promo": "Quick Cash rewards; low-price guarantee",
    "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
   },
@@ -1164,14 +1174,22 @@
    "name": "Enduro Engineering Skid Plate",
    "description": "Skid plate.",
    "image": "https://images.rockymountainatvmc.com/images/prod/275/e/end_24_ski_pla-1406580072.jpg",
-   "site": "RMATVMC",
-   "url": "https://www.rockymountainatvmc.com/parts/enduro-engineering-skid-plate-p?v=21674",
-   "price": 229.95,
-   "priceFrom": true,
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/enduro-engineering-skid-plate-yamaha-tenere-700",
+   "price": 218.45,
+   "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock — choose option/size at checkout",
-   "promo": "Quick Cash rewards; low-price guarantee",
-   "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
+   "stockText": "In stock, ships within 24 hrs (2026-12-21)",
+   "promo": "5% off (was $229.95)",
+   "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700",
+   "alsoAt": [
+    {
+     "site": "RMATVMC",
+     "price": 229.95,
+     "url": "https://www.rockymountainatvmc.com/parts/enduro-engineering-skid-plate-p?v=21674",
+     "note": "In stock"
+    }
+   ]
   },
   {
    "id": "g-tuskcb",
@@ -1243,15 +1261,15 @@
    "type": "aftermarket",
    "name": "Peak Design Motorcycle Mirror Phone Mount",
    "description": "Phone mount for mirror stem.",
-   "image": "https://images.rockymountainatvmc.com/images/prod/275/p/pea_26_mot_mir_pho_mou-blk-2186700001.jpg",
-   "site": "RMATVMC",
-   "url": "https://www.rockymountainatvmc.com/parts/peak-design-motorcycle-mirror-phone-mount-p?v=21674",
-   "price": 69.88,
+   "image": "https://www.revzilla.com/product_images/2314/5652/peak_design_mobile_mirror_mount_black.jpg",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/peak-design-mobile-mirror-mount",
+   "price": 99.95,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock (2 left at RMATVMC)",
-   "promo": "Quick Cash rewards; low-price guarantee",
-   "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
+   "stockText": "1 left (Black), ships within 24 hrs; discontinued at RMATVMC (2026-12-21)",
+   "promo": null,
+   "fitment": "Universal mirror-stem mount (10-16 mm) - no bike-specific fitment needed"
   },
   {
    "id": "dsp-ram",
@@ -1294,11 +1312,11 @@
    "image": "https://content.motosport.com/images/items/medium/PUI/PUIA05E/X001-Y001.jpg",
    "site": "MotoSport",
    "url": "https://www.motosport.com/puig-rally-windscreen",
-   "price": 190.58,
+   "price": 201.16,
    "priceFrom": false,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "MotoSport lists $190.58 (was $211.75); fits 2025 Tenere 700 per MotoSport.",
+   "promo": "MotoSport lists $201.16 (list $211.75)",
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1310,11 +1328,11 @@
    "image": "https://content.motosport.com/images/items/medium/PUI/PUI000K/X003-Y001.jpg",
    "site": "MotoSport",
    "url": "https://www.motosport.com/puig-touring-windscreen",
-   "price": 172.67,
+   "price": 182.26,
    "priceFrom": true,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "MotoSport from-price $172.67 (other option $184.13).",
+   "promo": "MotoSport from-price $182.26 (list $194.36)",
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1330,7 +1348,7 @@
    "priceFrom": false,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "Free shipping over $79; Halloween Slasher Deals (up to 75% off select items); Fast Cash $15 on orders over $150",
+   "promo": "Free shipping over $79",
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1346,7 +1364,7 @@
    "priceFrom": false,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "Free shipping over $79; Halloween Slasher Deals (up to 75% off select items); Fast Cash $15 on orders over $150",
+   "promo": "Free shipping over $79",
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1358,11 +1376,11 @@
    "image": null,
    "site": "MotoSport",
    "url": "https://www.motosport.com/puig-headlight-protector",
-   "price": 105.73,
+   "price": 111.61,
    "priceFrom": true,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "MotoSport lists $105.73 (was $117.48).",
+   "promo": "MotoSport lists $111.61 (list $117.48)",
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1374,11 +1392,11 @@
    "image": null,
    "site": "MotoSport",
    "url": "https://www.motosport.com/puig-dashboard-protector",
-   "price": 16.07,
+   "price": 16.96,
    "priceFrom": false,
    "inStock": true,
    "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "MotoSport lists $16.07 (was $17.85).",
+   "promo": null,
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1388,14 +1406,22 @@
    "name": "GB Racing Engine Cover Set",
    "description": "Engine case protection covers (clutch/stator/water pump available).",
    "image": "https://content.motosport.com/images/items/medium/GBC/GBC0004/X001-Y112.jpg",
-   "site": "MotoSport",
-   "url": "https://www.motosport.com/gb-racing-engine-cover-set",
-   "price": 279.5,
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/gb-racing-engine-cover-set-yamaha-mt-07-tenere-700-2025",
+   "price": 254.56,
    "priceFrom": false,
-   "inStock": false,
-   "stockText": "Out of stock at MotoSport (checked 2026-11-25)",
-   "promo": "Free shipping over $79; Halloween Slasher Deals (up to 75% off select items); Fast Cash $15 on orders over $150",
-   "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
+   "inStock": true,
+   "stockText": "In stock, ships within 24 hrs (2026-12-21)",
+   "promo": null,
+   "fitment": "RevZilla: fits 2025 Yamaha Tenere 700",
+   "alsoAt": [
+    {
+     "site": "MotoSport",
+     "price": 279.5,
+     "url": "https://www.motosport.com/gb-racing-engine-cover-set",
+     "note": "Sold out, ~3 weeks"
+    }
+   ]
   },
   {
    "id": "g-kri",
@@ -1408,9 +1434,9 @@
    "url": "https://www.motosport.com/kriega-osfootrest-eliminator",
    "price": 34.99,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "Exact Fit for 2025 T7 — confirm color/size on page",
-   "promo": "Free shipping over $79; Halloween Slasher Deals (up to 75% off select items); Fast Cash $15 on orders over $150",
+   "inStock": false,
+   "stockText": "Out of stock at MotoSport, both seat options (2026-12-21)",
+   "promo": null,
    "fitment": "MotoSport: Exact Fit 2025 Tenere 700"
   },
   {
@@ -1421,13 +1447,13 @@
    "description": "CNC shorty levers (30% off).",
    "image": null,
    "site": "NiceCNC",
-   "url": "https://www.nicecnc.com/products/shorty-brake-clutch-lever-for-yamaha-tenere700-xtz700-2019-2024-xsr700-2018-2024-mt-07-2018-2020",
+   "url": "https://www.nicecnc.com/products/yamaha-tenere-700-2019-2025-shorty-brake-clutch-lever",
    "price": 51.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "Back in stock on NiceCNC (checked 2026-11-28)",
-   "promo": "Sale: $51.99 (was $69.99)",
-   "fitment": "Title: Tenere 700 / XTZ700 2019-2025 (URL says 2024 — confirm)"
+   "stockText": "In stock (checked 2026-12-21)",
+   "promo": "Sale: $51.99 (was $69.99); code MERRY26/XMAS26: 15% off 2 parts, 17% off 3",
+   "fitment": "NiceCNC: Tenere 700 2019-2025 (incl. Rally Edition / World Raid)"
   },
   {
    "id": "nc-pegs",
@@ -1437,12 +1463,12 @@
    "description": "6061 aluminum, 4 colors (20% off).",
    "image": null,
    "site": "NiceCNC",
-   "url": "https://www.nicecnc.com/products/lengthened-enlarged-footpeg-for-yamaha-tenere700",
+   "url": "https://www.nicecnc.com/products/wide-foot-pegs-for-yamaha-tenere-700-2019-2025-rally-edition",
    "price": 69.99,
    "priceFrom": true,
    "inStock": true,
-   "stockText": "Back in stock on NiceCNC (checked 2026-11-28)",
-   "promo": "Sale: from $69.99 (was $99.99)",
+   "stockText": "In stock (checked 2026-12-21)",
+   "promo": "Sale: from $69.99 (was $99.99); code MERRY26/XMAS26: 15% off 2 parts, 17% off 3",
    "fitment": "Title: T7 XTZ700 19-25"
   },
   {
@@ -1458,7 +1484,7 @@
    "priceFrom": false,
    "inStock": true,
    "stockText": "In stock (per listing)",
-   "promo": "Halloween: TREAT15 = 15% off 2 parts, TREAT17 = 17% off 3 parts (+ holo stickers)",
+   "promo": "Holiday code MERRY26/XMAS26: 15% off 2 parts, 17% off 3",
    "fitment": "Title: Tenere 700 2019-2026"
   },
   {
@@ -1666,8 +1692,8 @@
    "price": 327.41,
    "priceFrom": true,
    "inStock": false,
-   "stockText": "Out of stock at MotoCampNerd (checked 2026-11-21); sale price $277.42 vs regular $369.90",
-   "promo": "Sale: $277.42 (was $369.90) - currently out of stock",
+   "stockText": "Listing removed at MotoCampNerd (page not found, 2026-12-21)",
+   "promo": null,
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1683,7 +1709,7 @@
    "priceFrom": false,
    "inStock": true,
    "stockText": "In Stock",
-   "promo": "Sale ended (was $48.74 on 2026-11-27); now $64.99 and out of stock.",
+   "promo": "Sale ended; now $64.99",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1695,11 +1721,12 @@
    "image": null,
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/helinox-chair-one",
-   "price": 109.95,
+   "price": 76.97,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock (checked 2026-11-21)",
-   "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
+   "stockText": "In Stock (checked 2026-12-21)",
+   "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed",
+   "promo": "Sale: $76.97 (was $109.95) at MotoCampNerd; Helinox direct is $109.95"
   },
   {
    "id": "mc-light",
@@ -2130,7 +2157,7 @@
    "image": null,
    "site": "ProCycle",
    "url": "https://procycle.us/product/3547-auxiliary-light-kit-xk-glow-dual-mode-led?fitment_model=199",
-   "price": 167.95,
+   "price": 190.95,
    "priceFrom": false,
    "inStock": true,
    "stockText": "Listed — confirm options",
@@ -2265,13 +2292,28 @@
    "description": "Collapsible rackless-friendly fuel bladder; packs down small when empty, daisy-chain webbing straps to luggage/racks. Includes pour spout.",
    "image": "https://cdn.shopify.com/s/files/1/0864/4657/1850/files/Armadillo-Stacked.png?v=1765367372",
    "site": "Giant Loop",
-   "url": "https://giantloopmoto.com/products/armadillo-bag",
-   "price": 139,
+   "url": "https://giantloopmoto.com/products/armadillo-bag-outlet-copy",
+   "price": 94.25,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock - $139.00 as of 2026-11-22",
+   "stockText": "Gray 2 gal outlet in stock; regular gray and black 2 gal sold out (2026-12-21)",
    "specs": "2 gal (7.6 L) · 20.5 x 12 x 4 in filled · black or gray",
-   "fitment": "Giant Loop: Universal / strap-on — no bike-specific fitment needed"
+   "fitment": "Giant Loop: Universal / strap-on — no bike-specific fitment needed",
+   "promo": "Outlet (gray): $94.25, was $145",
+   "alsoAt": [
+    {
+     "site": "Giant Loop",
+     "price": 149,
+     "url": "https://giantloopmoto.com/products/armadillo-bag-gray",
+     "note": "Regular gray 2 gal - sold out"
+    },
+    {
+     "site": "Giant Loop",
+     "price": 159,
+     "url": "https://giantloopmoto.com/products/armadillo-bag",
+     "note": "Black 2 gal - sold out"
+    }
+   ]
   },
   {
    "id": "fb-arm-3",
@@ -2282,13 +2324,21 @@
    "image": "https://cdn.shopify.com/s/files/1/0864/4657/1850/files/Armadillo-Stacked.png?v=1765367372",
    "site": "Giant Loop",
    "url": "https://giantloopmoto.com/products/armadillo-bag-gray",
-   "price": 125,
+   "price": 159,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "In Stock (Gray 3 gal) - $125.00 as of 2026-12-01",
+   "inStock": false,
+   "stockText": "Gray and black 3 gal sold out (2026-12-21); old $125 price was the 1 gal",
    "specs": "3 gal (11.4 L) · 24.5 x 13.25 x 5 in filled · black or gray",
    "fitment": "Giant Loop: Universal / strap-on — no bike-specific fitment needed",
-   "promo": "Sale ended (was $100); regular $125 at Giant Loop"
+   "promo": null,
+   "alsoAt": [
+    {
+     "site": "Giant Loop",
+     "price": 179,
+     "url": "https://giantloopmoto.com/products/armadillo-bag",
+     "note": "Black 3 gal - sold out"
+    }
+   ]
   },
   {
    "id": "fb-rotopax-1",
@@ -2397,11 +2447,11 @@
    "description": "Large 1680D ballistic nylon tool roll for extended ADV trips, welded-seam waterproof rain cover, pre-rolled with the Mosko blend of CruzTOOLS (lifetime warranty).",
    "image": "https://cdn.shopify.com/s/files/1/0396/9401/files/mosko-moto-tool-storage-fatty-tool-roll-v2-0-16709484806205_2de68dd7-7a7c-4218-9435-966afa99ceaa.jpg?v=1790881438",
    "site": "Mosko Moto",
-   "url": "https://moskomoto.com/collections/accessories/products/fatty-tool-roll-v2-0-rain-cover-adv-tool-kit",
+   "url": "https://moskomoto.com/products/fatty-tool-roll-v2-0",
    "price": 264,
    "priceFrom": false,
    "inStock": false,
-   "stockText": "Both variants out of stock at Mosko Moto as of 2026-11-23 (Pinner roll+kit $234 in stock)",
+   "stockText": "Both options sold out at Mosko Moto (roll $139; with rain cover + kit $264) (2026-12-21)",
    "specs": "Large roll · includes CruzTOOLS kit · waterproof rain cover",
    "fitment": "Mosko Moto: strap-on; fits Reckless pockets/MOLLE — no bike-specific fitment"
   },
@@ -2584,7 +2634,7 @@
    "inStock": true,
    "stockText": "Built to order",
    "fitment": "Listed by builder for Yamaha Tenere 700",
-   "promo": "Woody's lists $2,299.99 crossed out, now $2,099.99 (2026-12-03) - down from $2,599.",
+   "promo": "Woody's lists $2,599 (was $2,699)",
    "specs": "Colors: Black / Blue / Gold · 2-4 wk build"
   },
   {
@@ -2750,7 +2800,7 @@
    "image": null,
    "site": "ProCycle",
    "url": "https://procycle.us/model/yamaha/t7/wheels",
-   "price": 40.95,
+   "price": 41.95,
    "inStock": true,
    "stockText": "Listed",
    "fitment": "Listed by builder for Yamaha Tenere 700",
@@ -2776,50 +2826,36 @@
    "category": "Wheels/Tires — Rims (OEM)",
    "type": "oem",
    "name": "Yamaha OEM Front Wheel (21x1.85) — hub + rim + spoke set",
-   "description": "Yamaha sells the wheel as parts: hub BW3-25111-00-00 ($491.48) + rim 94418-21003-00 (silver, $353.48; 94418-21005-00 blue) + front spoke set BW3-F5104-00-00 ($161.42). Total excludes tire, rim band, bearings, seals. Diagram shown is the 2021 T7; same part numbers as the 2025 (RevZilla 2025 diagram).",
+   "description": "Yamaha sells the wheel as parts: hub BW3-25111-00-00 ($538.19) + rim 94418-21003-00 (silver, $408.59; 94418-21005-00 blue) + front spoke set BW3-F5104-00-00 ($221.39). Total excludes tire, rim band, bearings, seals.",
    "image": null,
-   "site": "MrCycles",
-   "url": "https://www.mrcycles.com/oemparts/a/yam/5ed6589d87a8660ef83f7ca4/front-wheel",
-   "price": 1006.38,
-   "inStock": true,
-   "stockText": "Stock not verified — confirm at checkout",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/oem/yamaha/2025-yamaha-tenere-700/front-wheel?submodel=tenere-700-xtz7sy",
+   "price": 1168.17,
+   "inStock": false,
+   "stockText": "RevZilla: hub and rim out of stock, spoke set 1-2 weeks (2026-12-21); MrCycles page is gone",
    "fitment": "OEM 2025 T7 parts diagram",
    "promo": null,
    "priceFrom": false,
    "specs": "Parts total (hub+rim+spokes). Axle, collars, bearings, balancer extra.",
-   "alsoAt": [
-    {
-     "site": "RevZilla",
-     "price": 1168.17,
-     "url": "https://www.revzilla.com/oem/yamaha/2025-yamaha-tenere-700/front-wheel?submodel=tenere-700-xtz7sy",
-     "note": "2025 XTZ7SY diagram; hub/rim/spokes listed out of stock when checked"
-    }
-   ]
+   "alsoAt": []
   },
   {
    "id": "w-oem-rear",
    "category": "Wheels/Tires — Rims (OEM)",
    "type": "oem",
    "name": "Yamaha OEM Rear Wheel (18x4.25) — hub + rim + spoke set",
-   "description": "Yamaha sells the wheel as parts: hub BW3-25311-00-00 ($542.77) + rim 94440-18003-00 (blue; 94440-18002-00 silver, $581.66) + rear spoke set BW3-F5304-00-00 ($176.27). Total excludes tire, rim band, tube, bearings, cush drive hub clutch, sprocket.",
+   "description": "Yamaha sells the wheel as parts: hub BW3-25311-00-00 ($576.89) + rim 94440-18003-00 (blue; 94440-18002-00 silver, $637.19) + rear spoke set BW3-F5304-00-00 ($212.39). Total excludes tire, rim band, tube, bearings, cush drive hub clutch, sprocket.",
    "image": null,
-   "site": "MrCycles",
-   "url": "https://www.mrcycles.com/oemparts/p/yamaha/bw3-25311-00-00/hub-rear",
-   "price": 1300.7,
-   "inStock": true,
-   "stockText": "Stock not verified — confirm at checkout",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/oem/yamaha/2025-yamaha-tenere-700/rear-wheel?submodel=tenere-700-xtz7sy",
+   "price": 1426.47,
+   "inStock": false,
+   "stockText": "RevZilla: hub, rim and spoke set out of stock (2026-12-21); MrCycles page is gone",
    "fitment": "OEM 2025 T7 parts diagram",
    "promo": null,
    "priceFrom": false,
    "specs": "Parts total (hub+rim+spokes). Bearings, cush drive, sprocket extra.",
-   "alsoAt": [
-    {
-     "site": "RevZilla",
-     "price": 1426.47,
-     "url": "https://www.revzilla.com/oem/yamaha/2025-yamaha-tenere-700/rear-wheel?submodel=tenere-700-xtz7sy",
-     "note": "2025 XTZ7SY diagram; hub/rim/spokes listed out of stock when checked"
-    }
-   ]
+   "alsoAt": []
   },
   {
    "id": "br-tusk-pad",
@@ -2972,14 +3008,22 @@
    "name": "K-Tech Shock Spring",
    "description": "Rate-matched rear shock spring.",
    "image": "https://images.rockymountainatvmc.com/images/prod/160/k/kte_26_sho_spr-75n-2187530005_06_07_08_09-2.jpg",
-   "site": "RMATVMC",
-   "url": "https://www.rockymountainatvmc.com/parts/k-tech-shock-spring-p?v=21674",
-   "price": 140.05,
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/k-tech-rear-shock-spring-yamaha-tenere-700-2021-2026",
+   "price": 133.38,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "Listed in stock",
+   "stockText": "Ships in 3-5 business days; choose spring rate (2026-12-21)",
    "fitment": "RMATVMC vehicle filter: 2025 Yamaha Tenere 700",
-   "promo": null
+   "promo": null,
+   "alsoAt": [
+    {
+     "site": "RMATVMC",
+     "price": 140.05,
+     "url": "https://www.rockymountainatvmc.com/parts/k-tech-shock-spring-p?v=21674",
+     "note": "Listed"
+    }
+   ]
   },
   {
    "id": "su-ktech-seals",
@@ -3149,11 +3193,11 @@
    "image": "https://www.naturehike.com/cdn/shop/files/Mini_Air_Pump_OatGray_Main.jpg?v=1750152805",
    "site": "Naturehike",
    "url": "https://www.naturehike.com/products/naturehike-ultralight-mini-air-pump-with-camping-light",
-   "price": 32.99,
+   "price": 29.69,
    "inStock": true,
    "stockText": "In stock",
    "fitment": "Universal camping gear",
-   "promo": "Both colors $32.99 now (sale price ended).",
+   "promo": "Sale: $29.69 (was $32.99)",
    "specs": "Light: yes · Oat Gray / Army Green ($30)"
   },
   {
@@ -3163,14 +3207,22 @@
    "name": "Flextail Zero Pump 2",
    "description": "Newer Zero Pump generation, no light. Rechargeable Zero Battery 900 (replaceable) charges via USB-C on the battery; 3.33 Wh, ~30 pads per charge, 1.7 oz (48 g) with battery and nozzle.",
    "image": "https://www.garagegrowngear.com/cdn/shop/files/Zero_Pump_2_by_FLEXTAIL_1.jpg?v=1779131422",
-   "site": "Garage Grown Gear",
-   "url": "https://garagegrowngear.com/products/zero-pump-by-flextail",
+   "site": "Flextail",
+   "url": "https://flextail.com/products/zero-pump-2-ultralight-pump-for-sleeping-pads",
    "price": 56.99,
    "inStock": true,
-   "stockText": "In stock",
+   "stockText": "In stock at Flextail; Garage Grown Gear sold out (2026-12-21)",
    "fitment": "Universal camping gear",
    "promo": null,
-   "specs": "No light · ships in 1-2 days"
+   "specs": "No light · ships in 1-2 days",
+   "alsoAt": [
+    {
+     "site": "Garage Grown Gear",
+     "price": 56.99,
+     "url": "https://garagegrowngear.com/products/zero-pump-by-flextail",
+     "note": "Sold out (2026-12-21)"
+    }
+   ]
   },
   {
    "id": "oilf-tusk",
@@ -3782,11 +3834,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0935/9242/0722/files/hero.png?v=1788238329",
    "site": "Munsyn",
    "url": "https://munsyn.com/products/munsyn-nomad-hydration-vest",
-   "price": 79.99,
+   "price": 69.99,
    "inStock": true,
-   "stockText": "Available per store catalog (product page also showed a Sold out label - verify)",
+   "stockText": "In stock per store catalog, all 3 colors (2026-12-21)",
    "fitment": "Universal rider gear",
-   "promo": "Was $149.99",
+   "promo": "Sale: $69.99 (list $198.99)",
    "specs": "2L (up to 3L) · ~1.4 lb"
   },
   {
@@ -4105,7 +4157,7 @@
      "site": "Campmor",
      "price": 54.95,
      "url": "https://www.campmor.com/products/platypus-1l-quickdraw-filter-system",
-     "note": "stock not confirmed"
+     "note": "Sold out (2026-12-21)"
     }
    ],
    "foundAt": "2026-10-18",
@@ -4153,7 +4205,7 @@
    "type": "oem",
    "priceFrom": false,
    "inStock": true,
-   "promo": "Black Friday: 28% off (was $330.10); free shipping over $49.99.",
+   "promo": "28% off MSRP ($330.10); free shipping over $49.99.",
    "fitment": "Factory-spec tire for the 2025 Ténéré 700 (owner-confirmed OEM: Pirelli Scorpion Rally STR)",
    "foundAt": "2026-10-18",
    "trending": false
@@ -4233,9 +4285,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4252,9 +4304,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4324,9 +4376,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4342,9 +4394,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
@@ -4530,11 +4582,11 @@
    "image": "https://www.revzilla.com/product_images/1400/5269/sedici_alexi2_mesh_jacket_black.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/sedici-alexi-2-mesh-jacket",
-   "price": 195.49,
+   "price": 229.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $195.49 (was $229.99) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.4★ (126) · Black/Sand/Silver · AX2 CE L2 armor · 2 handwarmer, 2 inside stash, 1 interior chest pocket · no hydration pocket",
    "foundAt": "2026-10-23",
@@ -4587,11 +4639,11 @@
    "image": "https://www.revzilla.com/product_images/1393/4464/sedici_alexi2_mesh_pants_black.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/sedici-alexi-2-mesh-pants",
-   "price": 152.99,
+   "price": 179.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $152.99 (was $179.99) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "3.8★ (138) · Black/Silver · AX2 CE L2 knee armor · 360° reflective trim",
    "foundAt": "2026-10-23",
@@ -4606,11 +4658,11 @@
    "image": "https://www.revzilla.com/product_images/1286/6320/fox_racing_titan_sport_jacket_300x300.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/dirt-bike/fox-racing-titan-sport-jacket-2019",
-   "price": 160,
+   "price": 199.95,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $160.0 (was $199.95) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.7★ (38) · CE Level 1: shoulders, elbows, chest, back · very ventilated · older 2019 model, runs bulky",
    "foundAt": "2026-10-23",
@@ -4644,11 +4696,11 @@
    "image": "https://www.revzilla.com/product_images/2160/1644/alpinestars_wrxgtx_gloves_black.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/alpinestars-wr-x-gtx-gloves",
-   "price": 161.96,
+   "price": 179.95,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $161.96 (was $179.95) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "3.8★ (26) · Gore-Tex · 133g PrimaLoft Gold",
    "foundAt": "2026-10-23",
@@ -4701,11 +4753,11 @@
    "image": "https://www.revzilla.com/product_images/2082/5856/sedici_bruno_gloves_black.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/sedici-bruno-gloves",
-   "price": 50.99,
+   "price": 59.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $50.99 (was $59.99) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.4★ (115) · Black",
    "foundAt": "2026-10-23",
@@ -4758,11 +4810,11 @@
    "image": "https://www.revzilla.com/product_images/2560/1094/airoh_commander2_carbon_helmet_black.jpg",
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/airoh-commander-2-carbon-helmet",
-   "price": 543.2,
+   "price": 679,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $543.2 (was $679.0) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": null,
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.6★ (9 reviews, new model) · DOT + ECE 22.06 · carbon is lighter than the 3.53 lb fiberglass version · white graphics exist only on the non-carbon shell (~$529)",
    "foundAt": "2026-10-23",
@@ -4825,10 +4877,10 @@
    "site": "RevZilla",
    "url": "https://www.revzilla.com/motorcycle/shoei-hornet-x2-helmet",
    "price": 699.99,
-   "priceFrom": false,
+   "priceFrom": true,
    "inStock": true,
-   "stockText": "In stock per RevZilla page (checked 2026-11-27)",
-   "promo": "RevZilla Black Friday sale: $699.99 (was $719.99) (checked 2026-11-27)",
+   "stockText": "In stock per RevZilla (2026-12-21)",
+   "promo": "From $699.99; some options $719.99",
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "4.7★ (182) · Snell M2025 + DOT · 3.92 lb · Deep Matte Grey is the color in MD ($719.99) · runners-up: LS2 Advant X Carbon 4.5★ (127) $599.98, Arai XD-5 4.3★ (85)",
    "foundAt": "2026-10-23",
@@ -4898,6 +4950,42 @@
    "specs": "4.79★ (59) · Black/Brown/Grey/Mil Green/Steel Blue/Tan · over-the-boot cut, zippered",
    "foundAt": "2026-10-23",
    "trending": false
+  },
+  {
+   "id": "hg-bb-alu-t7",
+   "category": "Hand Guards",
+   "type": "aftermarket",
+   "name": "Barkbusters Aluminum Handguard Hardware Kit (T7 2025-2026)",
+   "description": "Two-point aluminum wraparound mount kit. Hardware only - plastic shields sold separately.",
+   "image": "https://www.revzilla.com/product_images/2466/9435/barkbusters_barkbuster_handguard_kit_two_point_mount_yamaha_xtz700_tenere25_on_aluminum.jpg",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/barkbusters-aluminum-handguard-kit-yamaha-tenere-700-2025",
+   "price": 164.95,
+   "priceFrom": false,
+   "inStock": true,
+   "stockText": "In stock, ships within 24 hrs",
+   "promo": null,
+   "fitment": "RevZilla: fits 2025 Yamaha Tenere 700",
+   "foundAt": "2026-12-21",
+   "trending": "2025+ T7-specific Barkbusters mount kit"
+  },
+  {
+   "id": "su-ktech-20ids",
+   "category": "Suspension",
+   "type": "aftermarket",
+   "name": "K-Tech 20IDS Adventure Fork Cartridges",
+   "description": "Drop-in fork cartridge kit for the T7.",
+   "image": "https://www.revzilla.com/product_images/2641/8920/k_tech20_ids_adventure_fork_cartridges_yamaha_tenere70020212026.jpg",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/k-tech-20ids-adventure-fork-cartridges-yamaha-tenere-700-2021-2026",
+   "price": 984.5,
+   "priceFrom": false,
+   "inStock": true,
+   "stockText": "Ships in 3-5 business days",
+   "promo": null,
+   "fitment": "RevZilla: fits 2025 Yamaha Tenere 700",
+   "foundAt": "2026-12-21",
+   "trending": "Flagged new on RevZilla for the 2025 T7"
   }
  ]
 }
