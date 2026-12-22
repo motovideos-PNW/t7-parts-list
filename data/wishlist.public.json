@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:26:14-08:00",
+ "updatedAt": "2026-12-22T09:20:28-08:00",
  "settings": {
   "region": "WA"
  },
@@ -1655,14 +1655,28 @@
    "name": "Antigravity XP-10 Micro-Start Jump Starter",
    "description": "Compact jump starter.",
    "image": "https://cdn.shopify.com/s/files/1/0330/2513/0555/files/micro-start-xp10g2-jump-starter-antigravity-new.jpg?v=1729099183",
-   "site": "MotoCampNerd",
-   "url": "https://motocampnerd.com/products/antigravity-batteries-xp-10-micro-start-gen-2",
+   "site": "RevZilla",
+   "url": "https://www.revzilla.com/motorcycle/antigravity-xp-10-micro-start-power-supply",
    "price": 199.99,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock",
-   "promo": "October: free MCN Crush Cap on orders over $250",
-   "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
+   "stockText": "In Stock: ships within 24 hours (checked 2026-12-22)",
+   "promo": null,
+   "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed",
+   "alsoAt": [
+    {
+     "site": "MotoCampNerd",
+     "price": 199.99,
+     "url": "https://motocampnerd.com/products/antigravity-batteries-xp-10-micro-start-gen-2",
+     "note": "Sold out at MotoCampNerd 2026-12-22"
+    },
+    {
+     "site": "Antigravity Batteries",
+     "price": 199.99,
+     "url": "https://antigravitybatteries.com/products/micro-starts/xp-10-g2",
+     "note": "Manufacturer, listed in stock"
+    }
+   ]
   },
   {
    "id": "mc-camp1",
@@ -4285,9 +4299,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4304,9 +4318,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4376,9 +4390,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4394,9 +4408,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
