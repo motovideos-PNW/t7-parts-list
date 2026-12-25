@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:40:00-08:00",
+ "updatedAt": "2026-12-24T17:16:48Z",
  "settings": {
   "region": "WA"
  },
@@ -1721,8 +1721,8 @@
    "url": "https://motocampnerd.com/products/jetboil-mightymo",
    "price": 64.99,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "In Stock",
+   "inStock": false,
+   "stockText": "Out of stock at MotoCampNerd (checked 2026-12-24)",
    "promo": "Sale ended; now $64.99",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
@@ -4299,9 +4299,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4318,9 +4318,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4390,9 +4390,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4408,9 +4408,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
