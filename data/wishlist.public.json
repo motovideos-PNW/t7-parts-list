@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:17:38Z",
+ "updatedAt": "2026-12-30T17:23:59Z",
  "settings": {
   "region": "WA"
  },
@@ -693,8 +693,8 @@
    "site": "RMATVMC",
    "url": "https://www.rockymountainatvmc.com/parts/yamaha-hd-aluminum-skid-plate-p?v=21674",
    "price": 377.99,
-   "inStock": true,
-   "stockText": "In Stock (1 left, verified 2026-11-10)",
+   "inStock": false,
+   "stockText": "Temporarily out of stock at RMATVMC (checked 2026-12-30); Yamaha lists it at $384.99 at yamaha-motor.com (2025 fit unconfirmed). Enduro Engineering plate (g-eng) in stock at RevZilla",
    "promo": "Quick Cash rewards; low-price guarantee",
    "fitment": "RMATVMC: Fits 2025 YAMAHA TENERE 700"
   },
@@ -1513,11 +1513,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0330/2513/0555/products/msr-or-msr-fuel-bottles-moto-camp-nerd-motorcycle-camping-1.jpg?v=1729095325",
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/msr-msr®-fuel-bottles",
-   "price": 23.95,
+   "price": 16.77,
    "priceFrom": true,
    "inStock": true,
-   "stockText": "In Stock (checked 2026-12-01)",
-   "promo": "Sale ended; regular pricing from $23.95 (11 oz)",
+   "stockText": "In Stock (checked 2026-12-30)",
+   "promo": "Sale: from $16.77 (11 oz, was $23.95); 20 oz $20.97 (was $29.95)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed"
   },
   {
@@ -1735,12 +1735,12 @@
    "image": null,
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/helinox-chair-one",
-   "price": 76.97,
+   "price": 109.95,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock (checked 2026-12-21)",
+   "stockText": "In Stock (checked 2026-12-30)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed",
-   "promo": "Sale: $76.97 (was $109.95) at MotoCampNerd; Helinox direct is $109.95"
+   "promo": "MotoCampNerd sale ended; now regular $109.95 (same as Helinox direct)"
   },
   {
    "id": "mc-light",
@@ -4299,9 +4299,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4318,9 +4318,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4390,9 +4390,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4408,9 +4408,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
@@ -4731,8 +4731,8 @@
    "url": "https://www.revzilla.com/motorcycle/klim-vanguard-gtx-long-gloves-2022",
    "price": 199.99,
    "priceFrom": false,
-   "inStock": true,
-   "stockText": "Stealth Black only SM and MD in stock; check other colors (Oct 23)",
+   "inStock": false,
+   "stockText": "Out of stock in all sizes at RevZilla (checked 2026-12-30)",
    "promo": "",
    "fitment": "Universal riding gear — no bike fitment needed",
    "specs": "3.6★ (22) · weak-rated slot: no long-cuff winter glove found at 4★+ with full sizes",
