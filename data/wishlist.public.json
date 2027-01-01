@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:23:59Z",
+ "updatedAt": "2027-01-01T17:30:00Z",
  "settings": {
   "region": "WA"
  },
@@ -1735,12 +1735,12 @@
    "image": null,
    "site": "MotoCampNerd",
    "url": "https://motocampnerd.com/products/helinox-chair-one",
-   "price": 109.95,
+   "price": 71.46,
    "priceFrom": false,
    "inStock": true,
-   "stockText": "In Stock (checked 2026-12-30)",
+   "stockText": "In Stock (checked 2026-12-31)",
    "fitment": "MotoCampNerd: Universal / strap-on — no bike-specific fitment needed",
-   "promo": "MotoCampNerd sale ended; now regular $109.95 (same as Helinox direct)"
+   "promo": "MotoCampNerd sale: $71.46, was $109.95 (35% off)"
   },
   {
    "id": "mc-light",
@@ -4299,9 +4299,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-3pin",
@@ -4318,9 +4318,9 @@
    "promo": "",
    "trending": false,
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-caradapter",
@@ -4390,9 +4390,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-split-plug",
@@ -4408,9 +4408,9 @@
    "promo": "",
    "site": "Amazon",
    "alsoAt": [],
-   "priceNote": "Check price on Amazon",
    "price": null,
-   "image": null
+   "image": null,
+   "priceNote": "Check price on Amazon"
   },
   {
    "id": "cu-sl-guide",
